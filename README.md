@@ -10,4 +10,4 @@ This was an attempt to understanding and learning how display buffers work on th
 
 # Note
 We probably will never finish this project because we got what we wanted,
-it was kind of a project we started on a whim for fun, then prompt abandoned for other projects.
+it was kind of a project we started on a whim for fun, then promptly abandoned for other projects.
